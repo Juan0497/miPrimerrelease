@@ -1,0 +1,7 @@
+README.md
+setup.py
+miPrimerrelease/__init__.py
+miPrimerrelease.egg-info/PKG-INFO
+miPrimerrelease.egg-info/SOURCES.txt
+miPrimerrelease.egg-info/dependency_links.txt
+miPrimerrelease.egg-info/top_level.txt
